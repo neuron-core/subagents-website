@@ -26,7 +26,9 @@ const body = `# ${PRODUCT_NAME}
 
 > ${SITE.description}
 
-${PRODUCT_NAME} is an advanced extension of ${BRAND}, available under a commercial license. When the model calls a background tool, the tool answers at once with a task ID and the turn ends, so the chat stays free. Another PHP process does the work. When it finishes, the result is delivered into the conversation as a message and starts a new turn of the agent, which carries on by itself.
+${PRODUCT_NAME} is a custom development for ${BRAND} agents, and one example of the custom AI agent features we build for companies. Want something similar in your application? [Talk to us](${LINKS.contact}).
+
+When the model calls a background tool, the tool answers at once with a task ID and the turn ends, so the chat stays free. Another PHP process does the work. When it finishes, the result is delivered into the conversation as a message and starts a new turn of the agent, which carries on by itself.
 
 Kinds of background work:
 
@@ -46,7 +48,7 @@ Key facts:
 
 ## Links
 
-- [Talk to us](${LINKS.contact}): get a license and access to the packages
+- [Talk to us](${LINKS.contact}): get something similar built into your application
 - [${BRAND} on GitHub](${LINKS.neuronGithub}): the open-source framework, under the MIT license, that ${PRODUCT_NAME} extends
 - [${BRAND} documentation](${LINKS.neuronDocs})
 `;

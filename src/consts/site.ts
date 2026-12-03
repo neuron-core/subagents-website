@@ -19,6 +19,6 @@ export const NAV: NavItem[] = [
   { label: 'How it works', href: '#how-it-works' },
   { label: 'Features', href: '#features' },
   { label: 'Production', href: '#production' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Custom development', href: '#custom-development' },
   { label: 'Neuron IQ', href: LINKS.neuronIq, external: true },
 ];

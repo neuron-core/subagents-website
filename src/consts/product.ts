@@ -26,28 +26,6 @@ export const MANAGEMENT_TOOLS = { check: 'check_tool', stop: 'stop_tool' } as co
 
 export const SUBAGENT_MAX_ATTEMPTS = 3;
 
-/** Time limits of the on-demand bash tool in the code examples. */
-export const BASH_TIMEOUT_SECONDS = { lease: 1800, background: 1500 } as const;
-
-/** Copy items use `code` and **bold**, rendered by `inline()` from src/lib/format.ts. */
-export const BASIC_TERMS = [
-  {
-    term: 'Agent',
-    definition:
-      'A program that uses a language model (LLM) to decide what to do next. You give it instructions and tools; it chooses which tools to call, reads their results and writes an answer.',
-  },
-  {
-    term: 'Tool',
-    definition:
-      'A function the agent can call: search the web, query your database, run a shell command, send an email.',
-  },
-  {
-    term: 'Turn',
-    definition:
-      "Everything that happens between a message and the agent's answer to it. In one turn the model may call many tools, one after another, before it replies.",
-  },
-];
-
 export const BACKGROUND_KINDS = [
   {
     name: 'Sub-agent',

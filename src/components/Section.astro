@@ -23,7 +23,7 @@ const hasLead = Astro.slots.has('lead');
     {
       Astro.slots.has('aside') ? (
         <>
-          <Split offset>
+          <Split>
             <h2 class="t-heading">{heading}</h2>
             {hasLead && (
               <p class="t-lead muted">

@@ -1,16 +1,13 @@
 ---
 interface Props {
-  /** On wide screens, the aside starts lower than the main column. */
-  offset?: boolean;
-  /** On wide screens, the two columns are centered on each other vertically. */
-  centered?: boolean;
   class?: string;
 }
 
-const { offset = false, centered = false, class: className } = Astro.props;
+const { class: className } = Astro.props;
 ---
 
-<div class:list={['split', { offset, centered }, className]}>
+{/* Two columns on wide screens, centered on each other vertically; one column below that. */}
+<div class:list={['split', className]}>
   <div class="main"><slot /></div>
   <div class="aside"><slot name="aside" /></div>
 </div>
@@ -22,7 +19,7 @@ const { offset = false, centered = false, class: className } = Astro.props;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: var(--split-gap);
-    align-items: start;
+    align-items: center;
 
     @include lg {
       grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -35,13 +32,5 @@ const { offset = false, centered = false, class: className } = Astro.props;
     flex-direction: column;
     gap: var(--space-4);
     min-width: 0;
-  }
-
-  .split.centered {
-    align-items: center;
-  }
-
-  .offset > .aside {
-    margin-top: var(--split-offset);
   }
 </style>

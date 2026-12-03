@@ -1,0 +1,59 @@
+---
+import { LINKS } from '../../consts/site';
+import Actions from '../Actions.astro';
+import Button from '../Button.astro';
+import Container from '../Container.astro';
+---
+
+{/*
+  The call to action in the middle of the page: a full-width ink band between the light sections.
+  On wide screens the heading and the call to action sit side by side, centered on each other vertically.
+*/}
+<section id="custom-development" class="band" data-theme="ink">
+  <Container>
+    <div class="columns">
+      <div class="column">
+        <p class="t-small eyebrow">Custom development</p>
+        <h2 class="t-display">This is just one example of what we build.</h2>
+      </div>
+      <div class="column">
+        <p class="t-lead muted">
+          We design and build custom AI agent features for companies, inside the applications they already run.
+        </p>
+        <Actions>
+          <Button href={LINKS.contact} target="_blank" rel="noopener" size="lg">Talk to us</Button>
+        </Actions>
+      </div>
+    </div>
+  </Container>
+</section>
+
+<style lang="scss">
+  @use 'variables/breakpoints' as *;
+
+  .band {
+    padding-block: var(--section-padding);
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--split-gap);
+    align-items: center;
+
+    @include lg {
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    }
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .eyebrow {
+    color: var(--color-accent-text);
+    font-weight: var(--font-weight-semibold);
+  }
+</style>
